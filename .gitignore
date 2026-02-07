@@ -1,0 +1,20 @@
+# Ignorera tunga AI-modeller (De laddas ner automatiskt av koden)
+*.pt
+*.onnx
+
+# Ignorera virtuella miljöer (Dessa är unika för din dator)
+venv/
+env/
+.env
+
+# Ignorera Python cache-filer (Skräpfiler)
+__pycache__/
+*.pyc
+
+# Ignorera videos du spelat in
+*.mp4
+*.avi
+*.mov
+
+# Ignorera dina privata inställningar (om du har lösenord)
+secrets.py
